@@ -20,6 +20,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.RemoteException;
 import android.os.ServiceManager;
+import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.provider.Settings;
 import android.util.ArraySet;
@@ -27,6 +28,7 @@ import android.util.Log;
 import android.view.Display;
 import android.view.IWindowManager;
 import android.view.WindowManagerGlobal;
+import android.widget.Toast;
 
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
@@ -57,6 +59,9 @@ import lineageos.providers.LineageSettings;
 public class ButtonSettings extends SettingsPreferenceFragment
         implements Preference.OnPreferenceChangeListener, Searchable {
     private static final String TAG = "SystemSettings";
+
+    private static final String KEY_BACK_BUTTON_COMPATIBILITY = "back_button_compatibility";
+    private static final String PROP_PREDICTIVE_BACK = "persist.wm.debug.predictive_back";
 
     private static final String KEY_BUTTON_BACKLIGHT = "button_backlight";
     private static final String KEY_BACK_WAKE_SCREEN = "back_wake_screen";
@@ -146,6 +151,7 @@ public class ButtonSettings extends SettingsPreferenceFragment
     private SwitchPreferenceCompat mSwapCapacitiveKeys;
     private SwitchPreferenceCompat mNavBarInverse;
     private SwitchPreferenceCompat mEnableTaskbar;
+    private SwitchPreferenceCompat mBackButtonCompatibility;
 
     private PreferenceCategory mNavigationPreferencesCat;
 
@@ -164,6 +170,11 @@ public class ButtonSettings extends SettingsPreferenceFragment
         final Resources res = getResources();
         final ContentResolver resolver = requireActivity().getContentResolver();
         final PreferenceScreen prefScreen = getPreferenceScreen();
+
+        mBackButtonCompatibility = findPreference(KEY_BACK_BUTTON_COMPATIBILITY);
+        mBackButtonCompatibility.setChecked(
+                !SystemProperties.getBoolean(PROP_PREDICTIVE_BACK, false));
+        mBackButtonCompatibility.setOnPreferenceChangeListener(this);
 
         final boolean hasPowerKey = DeviceUtils.hasPowerKey();
         final boolean hasHomeKey = false;//DeviceUtils.hasHomeKey(getActivity());
@@ -590,6 +601,9 @@ public class ButtonSettings extends SettingsPreferenceFragment
     public void onResume() {
         super.onResume();
 
+        mBackButtonCompatibility.setChecked(
+                !SystemProperties.getBoolean(PROP_PREDICTIVE_BACK, false));
+
         // Power button ends calls.
         if (mPowerEndCall != null) {
             final int incallPowerBehavior = Settings.Secure.getInt(getContentResolver(),
@@ -640,7 +654,20 @@ public class ButtonSettings extends SettingsPreferenceFragment
 
     @Override
     public boolean onPreferenceChange(Preference preference, Object newValue) {
-        if (preference == mBackLongPressAction ||
+        if (preference == mBackButtonCompatibility) {
+            try {
+                // Compatibility mode uses legacy dispatch so the IME can consume Back.
+                SystemProperties.set(PROP_PREDICTIVE_BACK, (Boolean) newValue ? "0" : "1");
+            } catch (RuntimeException e) {
+                Log.e(TAG, "Unable to change Back button compatibility", e);
+                Toast.makeText(requireContext(), R.string.back_button_compatibility_error,
+                        Toast.LENGTH_LONG).show();
+                return false;
+            }
+            Toast.makeText(requireContext(), R.string.back_button_compatibility_restart,
+                    Toast.LENGTH_LONG).show();
+            return true;
+        } else if (preference == mBackLongPressAction ||
                 preference == mNavigationBackLongPressAction) {
             handleListChange((ListPreference) preference, newValue,
                     LineageSettings.System.KEY_BACK_LONG_PRESS_ACTION);

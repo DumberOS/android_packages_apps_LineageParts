@@ -177,6 +177,10 @@
 
     <!-- Button settings -->
     <string name="button_pref_title">Buttons</string>
+    <string name="back_button_compatibility_title">Force back key as backspace</string>
+    <string name="back_button_compatibility_summary">Backspace fix for apps such as Firefox.</string>
+    <string name="back_button_compatibility_restart">Restart your phone to apply this change.</string>
+    <string name="back_button_compatibility_error">Could not change Back button compatibility.</string>
     <string name="hardware_keys_power_key_title">Power button</string>
     <string name="power_button_action_title">Power button action</string>
     <string name="power_button_action_screen_off">Always turn off the screen</string>
