@@ -116,7 +116,7 @@
     <string name="live_display_color_profile_astronomy_summary">Gecə görünüşünü qorumaq üçün dərin qırmızı</string>
     <string name="live_display_color_profile_photography_title">Fotoqraflıq</string>
     <string name="live_display_color_profile_photography_summary">Fotolar üçün mükəmməl rəng istehsalı</string>
-    <string name="live_display_color_profile_basic_title">Əsas</string>
+    <string name="live_display_color_profile_basic_title">Təməl</string>
     <string name="live_display_color_profile_basic_summary">Ekranı kalibrasiya etmədən istifadə et</string>
     <string name="live_display_color_profile_adaptive_title">Adaptiv</string>
     <string name="live_display_color_profile_adaptive_summary">Rəngləri mühit şərtlərinə görə uyğunlaşdır</string>
@@ -141,7 +141,7 @@
     <string name="adj_contrast_title">Ziddiyyət</string>
     <string name="button_pref_title">Düymәlәr</string>
     <string name="hardware_keys_power_key_title">Güc düyməsi</string>
-    <string name="hardware_keys_home_key_title">Əsas ekran düyməsi</string>
+    <string name="hardware_keys_home_key_title">Ana ekran düyməsi</string>
     <string name="hardware_keys_back_key_title">Geri düyməsi</string>
     <string name="hardware_keys_menu_key_title">Menyu düyməsi</string>
     <string name="hardware_keys_assist_key_title">Axtarış düyməsi</string>
@@ -182,7 +182,7 @@
     <string name="volume_answer_call_title">Zəngə cavab ver</string>
     <string name="volume_answer_call_summary">Gələn zəngləri səs düymələrini basaraq cavabla</string>
     <string name="home_answer_call_title">Zəngə cavab ver</string>
-    <string name="home_answer_call_summary">Gələn zəngləri əsas ekran düyməsinə basaraq cavabla</string>
+    <string name="home_answer_call_summary">Gələn zəngləri ana ekran düyməsinə basaraq cavabla</string>
     <string name="extras_title">Əlavələr</string>
     <string name="additional_buttons_title">Əlavə düymələr</string>
     <string name="click_partial_screenshot_title">Qismən ekran şəkli üçün basın</string>
@@ -210,8 +210,8 @@
     <string name="navigation_bar_arrow_keys_title">Yazı yazanda ox düymələrini göstər</string>
     <string name="navigation_bar_arrow_keys_summary">Yazı yazarkən sol və sağ kursor düymələrini göstər. Klaviatura dəyişdiricini yararsız edir.</string>
     <string name="navigation_bar_back_long_press_title">Geri düyməsinə uzun basma</string>
-    <string name="navigation_bar_home_long_press_title">Əsas ekran düyməsinə uzun basma</string>
-    <string name="navigation_bar_home_double_tap_title">Əsas ekran düyməsinə cüt toxunma</string>
+    <string name="navigation_bar_home_long_press_title">Ana ekran düyməsinə uzun basma</string>
+    <string name="navigation_bar_home_double_tap_title">Ana ekran düyməsinə cüt toxunma</string>
     <string name="navigation_bar_app_switch_long_press_title">Son tətbiqlər düyməsinə uzun basma</string>
     <string name="navigation_bar_edge_long_swipe_title">Kənar boyunca sürüşdürmə hərəkəti</string>
     <string name="power_menu_title">Güc menyusu</string>
@@ -222,11 +222,11 @@
     <string name="power_menu_users_title">İstifadəçi dəyişdirici</string>
     <string name="power_menu_bug_report_title">Xəta hesabatı</string>
     <string name="power_menu_bug_report_devoptions_unavailable">Tərtibatçı ayarları fəal olmadığı üçün xəta hesabatı sıradan çıxarıldı</string>
-    <string name="power_menu_bug_report_unavailable_for_user">Əsas olmayan istifadəçilər üçün xəta hesabatı sıradan çıxarıldı.</string>
+    <string name="power_menu_bug_report_unavailable_for_user">Birinci dərəcəli olmayan istifadəçilər üçün xəta hesabatı sıradan çıxarıldı.</string>
     <string name="power_menu_emergency_title">Fövqəladə hal</string>
     <string name="power_menu_devicecontrols_title">Cihaz kontrolları</string>
     <string name="power_menu_advanced_restart_title">Qabaqcıl yenidən başlatma</string>
-    <string name="power_menu_advanced_restart_summary">Kilid açılanda, geri qaytarma və ya bootloader rejimində yenidən başlatmaq üçün güc düyməsinə seçimlər əlavə edir</string>
+    <string name="power_menu_advanced_restart_summary">Kilid açılanda, geri qaytarma və ya bootloader rejimində yenidən başlatmaq üçün güc düyməsinə seçənəklər əlavə edir</string>
     <string name="power_menu_emergency_affordance_enabled">Fövqəladə hal təminatı fəaldır</string>
     <string name="camera_double_tap_power_gesture_title">Kameraya keçmək üçün güc düyməsinə iki dəfə bas</string>
     <string name="camera_double_tap_power_gesture_desc">Ekran kilidini açmadan kameranı tez açmaq</string>
@@ -275,7 +275,7 @@
     <string name="profile_unknown_nfc_tag">Bilinməyən profil</string>
     <string name="profile_add_nfc_text">Bu NFC etiketi bilinməyən profilə yönəldilir. Bu NFC etiketini mövcud profilə qoşmaq, gələcəkdə həmin profilin seçilməsini təmin edə bilər.</string>
     <string name="profile_select">Profil seçin</string>
-    <string name="profile_remove_dialog_message">%1$s profili çıxarılsın?</string>
+    <string name="profile_remove_dialog_message">%1$s profili kənarlaşdırılsın?</string>
     <string name="profile_populate_profile_from_state">Hazırkı cihaz ayarları istifadə edilərək profil konfiqurasiya edilsin?</string>
     <string name="profile_menu_fill_from_state">Hazırkı cihaz ayarlarını daxilə köçür</string>
     <string name="profile_remove_current_profile">Hazırkı profil silinə bilməz!</string>
@@ -318,7 +318,7 @@
     <string name="soundtone_title">Bildiriş səsi</string>
     <string name="profile_system_settings_title">Sistem ayarları</string>
     <string name="profile_lockmode_title">Kilid ekranı rejimi</string>
-    <string name="profile_lockmode_policy_disabled_summary">Bu profil, bir cihaz inzibatçı siyasəti tərəfindən sıradan çıxarıldı</string>
+    <string name="profile_lockmode_policy_disabled_summary">Bu profil seçənəyi, bir cihaz inzibatçı siyasəti tərəfindən sıradan çıxarıldı</string>
     <string name="profile_lockmode_insecure_summary">PIN və ya parol soruşma</string>
     <string name="profile_lockmode_disabled_summary">Kilid ekranını sıradan çıxart</string>
     <string name="profile_airplanemode_title">Təyyarə rejimi</string>
@@ -352,9 +352,9 @@
     <string name="status_bar_quick_qs_pulldown_right">Sağ</string>
     <string name="status_bar_double_tap_to_sleep_title">Yuxuya keçmək üçün iki dəfə toxun</string>
     <string name="status_bar_double_tap_to_sleep_summary">Ekranı söndürmək üçün status çubuğuna iki dəfə toxunun</string>
-    <string name="status_bar_icons_title">Status çubuğu ikonları</string>
-    <string name="status_bar_system_icons_title">Sistem ikonları</string>
-    <string name="status_bar_system_icons_summary">Hansı status çubuğu ikonlarının göstəriləcəyinə nəzarət edin</string>
+    <string name="status_bar_icons_title">Status çubuğu simgələri</string>
+    <string name="status_bar_system_icons_title">Sistem simgələri</string>
+    <string name="status_bar_system_icons_summary">Hansı status çubuğu simgələrinin göstəriləcəyinə nəzarət edin</string>
     <string name="status_bar_clock_title">Saat</string>
     <string name="status_bar_clock_show_seconds_title">Saniyəni göstər</string>
     <string name="status_bar_clock_show_seconds_summary">Saat, dəqiqə, və saniyəni göstər</string>
@@ -371,13 +371,13 @@
     <string name="status_bar_am_pm_hidden">Gizli</string>
     <string name="status_bar_battery_title">Batareya göstəricisi</string>
     <string name="status_bar_battery_style_title">Batareya status stili</string>
-    <string name="status_bar_battery_style_icon_portrait">Şaquli ikon</string>
+    <string name="status_bar_battery_style_icon_portrait">Şaquli simgə</string>
     <string name="status_bar_battery_style_circle">Dairə</string>
     <string name="status_bar_battery_style_text">Mətn</string>
     <string name="status_bar_battery_percentage_title">Batareya faizi</string>
     <string name="status_bar_battery_percentage_default">Gizli</string>
-    <string name="status_bar_battery_percentage_text_inside">İkonun daxilində</string>
-    <string name="status_bar_battery_percentage_text_next">İkonun yanında</string>
+    <string name="status_bar_battery_percentage_text_inside">Simgənin daxilində</string>
+    <string name="status_bar_battery_percentage_text_next">Simgənin yanında</string>
     <string name="status_bar_brightness_category">Parlaqlıq</string>
     <string name="status_bar_brightness_slider_title">Parlaqlıq diyircəyini göstər</string>
     <string name="status_bar_brightness_slider_summary">Cəld Ayarlardan parlaqlığı nizamla</string>
@@ -413,11 +413,11 @@
     <string name="contributors_cloud_fragment_title">Töhfə verənlər</string>
     <string name="contributors_cloud_loading_message">Töhfə verənlər verisi yüklənir\u2026</string>
     <string name="contributors_cloud_failed_message">Töhfə verənlər verisi yüklənə bilmədi</string>
-    <string name="contributor_info_menu">Töhfə verənlər məlumatı</string>
+    <string name="contributor_info_menu">Töhfəçi bilgiləri</string>
     <string name="contributor_info_msg"><![CDATA[<b>Ad:</b> <xliff:g id="name">%1$s</xliff:g><br/><br/>
                  <b>Ləqəb:</b> <xliff:g id="nick">%2$s</xliff:g><br/><br/>
                  <b>Daxil edilənlər:</b> <xliff:g id="commits">%3$s</xliff:g>]]></string>
-    <string name="contributions_info_menu">Töhfələr barədə məlumat</string>
+    <string name="contributions_info_menu">Töhfələr barədə bilgilər</string>
     <string name="contributions_info_msg"><![CDATA[<b>Cəmi töhfə verənlər:</b> <xliff:g id="total_contributors">%1$s</xliff:g><br/><br/>
                  <b>Cəmi daxil edilənlər:</b> <xliff:g id="total_commits">%2$s</xliff:g><br/><br/>
                  <b>Son güncəlləmə:</b> <xliff:g id="date">%3$s</xliff:g>]]></string>
@@ -425,7 +425,7 @@
     <string name="anonymous_statistics_summary">Anonim statistika göndərməni tərcih edərək, LineageOS-u təkmilləşdirməyimizə kömək edin</string>
     <string name="anonymous_statistics_warning_title">Haqqında</string>
     <string name="anonymous_statistics_warning">LineageOS Statistikalarına daxil olmaqla, cihazlar arasındakı unikal quraşdırmaların
-        izlənilməsi üçün LineageOS-un gəlişdiricilərinə fərdi olmayan verilərin göndərilməsinə icazə veriləcək. Göndərilən məlumatlar, məxfiliyiniz və ya fərdi veriləriniz
+        izlənilməsi üçün LineageOS-un gəlişdiricilərinə fərdi olmayan verilərin göndərilməsinə icazə veriləcək. Göndərilən bilgilər, məxfiliyiniz və ya fərdi veriləriniz
         üçün təhlükəli olmayan unikal bir identifikator ehtiva edir. Verilər, hər açlış zamanı göndərilir.\n\nGöndərilən verilərə nümunə olaraq \"Veriləri önizlə\"yə toxunun.</string>
     <string name="enable_reporting_title">Hesabat göndərməni fəallaşdır</string>
     <string name="preview_data_title">Veriləri önizlə</string>
@@ -466,7 +466,7 @@
     <string name="touchscreen_gestures_haptic_feedback_summary">Toxunuşlu ekran jestləri aşkarlananda titrət</string>
     <string name="touchscreen_gesture_two_finger_down_swipe_title">İki barmaqla aşağı sürüşdür</string>
     <string name="touchscreen_gesture_one_finger_up_swipe_title">Bir barmaqla aşağı sürüşdür</string>
-    <string name="touchscreen_gesture_one_finger_up_swipe_home_title">Əsas ekran düyməsini yuxarı sürüşdür</string>
+    <string name="touchscreen_gesture_one_finger_up_swipe_home_title">Ana ekran düyməsini yuxarı sürüşdür</string>
     <string name="touchscreen_gesture_one_finger_down_swipe_title">Bir barmaqla aşağı sürüşdür</string>
     <string name="touchscreen_gesture_one_finger_left_swipe_title">Bir barmaqla sola sürüşdür</string>
     <string name="touchscreen_gesture_one_finger_right_swipe_title">Bir barmaqla sağa sürüşdür</string>
@@ -517,18 +517,18 @@
     <string name="trust_feature_encryption_value_enabled">Fəaldır</string>
     <string name="trust_feature_encryption_value_nolock">Təhlükəsiz bir kilid ekranı lazımdır</string>
     <string name="trust_feature_encryption_value_disabled">Sıradan çıxarıldı</string>
-    <string name="trust_feature_encryption_explain">Cihazınızın şifrələnməsi, telefonunuz Android-də başladılmadıqda verilərinizə erişməyinizi əngəlləyir. Bu xüsusilə telefonunuz oğurlandığı vaxt önəmlidir, beləcə mesajlarınızın, kontaktlarınızın və digər özəl məlumatlarınızın başqaları tərəfindən şifrəniz olmadan oxunmasının qarşısını alar.\nŞifrələməni daha effektiv etmək üçün təhlükəsiz bir kilid ekranı parolu ayarlamalısınız.</string>
+    <string name="trust_feature_encryption_explain">Cihazınızın şifrlənməsi, telefonunuz Android-də başladılmadıqda verilərinizə erişimi əngəlləyir. Bu, xüsusilə telefonunuz oğurlandığı vaxt önəmlidir, beləcə parolunuz olmadan mesajlarınızın, kontaktlarınızın və digər şəxsi bilgilərinizin başqaları tərəfindən oxunmasının qarşısını alınır.\nŞifrləməni daha effektiv etmək üçün təhlükəsiz bir kilid ekranı parolu ayarlamalısınız.</string>
     <string name="trust_category_tools">Məxfilik</string>
     <string name="trust_notification_alerts_title">Güvənlik xəbərdarlıqları</string>
     <string name="trust_warnings_alerts_intro">Xəbərdarlıq almaq istədiyiniz güvənlik məsələlərini seçə bilərsiniz. Güvənlik üçün bütün xəbərdarlıqları fəallaşdırmağınız məsləhətdir</string>
     <string name="trust_warnings_selinux">SELinux statusu</string>
     <string name="trust_warnings_keys">Quruluş imzası</string>
     <string name="trust_onboarding_title">Trust-a salam de</string>
-    <string name="trust_onboarding_description">Trust, cihazınızı güvəndə saxlamağa və məxfiliyinizi qorumağa kömək edir.\n Trust ikonu, yalnız səhifənin məzmunu doğrulandığı zaman göstərilir.</string>
+    <string name="trust_onboarding_description">Trust, cihazınızı güvəndə saxlamağa və məxfiliyinizi qorumağa kömək edir.\n Trust simgəsi, yalnız səhifənin məzmunu doğrulandığı zaman göstərilir.</string>
     <string name="trust_onboarding_learn_more">Ətraflı öyrən</string>
     <string name="trust_onboarding_done">Anladım</string>
     <string name="trust_restrict_usb_title">USB-ni məhdudlaşdır</string>
-    <string name="trust_restrict_usb_summary">Qulaqlıq, anbar, giriş cihazları (maus, klaviatura, joystiklər) və ADB kimi USB bağlantıları üçün kontrol dəstəyi</string>
+    <string name="trust_restrict_usb_summary">Qulaqlıq, depolama cihazları, giriş cihazları (maus, klaviatura, joystiklər) və ADB kimi USB bağlantıları üçün kontrol dəstəyi</string>
     <string name="trust_restrict_usb_always">USB bağlantılarını rədd et</string>
     <string name="trust_restrict_usb_keyguard">USB bağlantılarına ekran kilidi açıq olanda icazə ver</string>
     <string name="trust_restrict_usb_disabled">USB bağlantılarına həmişə icazə ver</string>
